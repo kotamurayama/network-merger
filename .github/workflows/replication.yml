@@ -25,3 +25,5 @@ jobs:
         run: python verify.py
       - name: Check the self-contained notebook against the script
         run: python check_notebook.py
+      - name: Test output comparisons and versioned links
+        run: python -m unittest -v test_check_notebook

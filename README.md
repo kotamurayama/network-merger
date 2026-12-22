@@ -1,11 +1,11 @@
 # A Network Approach to Merger Analysis
 
-**Kota Murayama** · Replication code v1.0.0 · 22 December 2026
+**Kota Murayama** · Replication code v1.0.1 · 22 December 2026
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kotamurayama/network-merger/blob/main/Network_Merger.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kotamurayama/network-merger/blob/v1.0.1/Network_Merger.ipynb)
 [![Replication](https://github.com/kotamurayama/network-merger/actions/workflows/replication.yml/badge.svg?branch=main)](https://github.com/kotamurayama/network-merger/actions/workflows/replication.yml)
 
-[Working paper](https://drive.google.com/file/d/1Lq4FFXVoD_8BBv59DejQGwjNlzsZkhyz/view) · [arXiv](https://arxiv.org/abs/2612.16141) · [Download v1.0.0](https://github.com/kotamurayama/network-merger/archive/refs/tags/v1.0.0.zip) · [Results](reference/summary.txt)
+[Working paper](https://drive.google.com/file/d/1Lq4FFXVoD_8BBv59DejQGwjNlzsZkhyz/view) · [arXiv](https://arxiv.org/abs/2612.16141) · [Download v1.0.1](https://github.com/kotamurayama/network-merger/archive/refs/tags/v1.0.1.zip) · [Results](reference/summary.txt)
 
 This package reproduces the numerical examples in the [10 December 2026 working paper](https://kotamurayama.github.io/#mergers). The computations use the 22 December TeX snapshot. Table numbering, numerical entries and signs agree across these versions.
 
@@ -13,7 +13,7 @@ All 48 numerical results in Tables 3–8 match the paper at the precision shown.
 
 ## Start here
 
-- **Run in your browser.** Select [Open in Colab](https://colab.research.google.com/github/kotamurayama/network-merger/blob/main/Network_Merger.ipynb), then **Runtime → Run all**. The notebook includes the inputs, code and mathematical notes.
+- **Run in your browser.** Select [Open in Colab](https://colab.research.google.com/github/kotamurayama/network-merger/blob/v1.0.1/Network_Merger.ipynb), then **Runtime → Run all**. The notebook includes the inputs, code and mathematical notes.
 - **Read the results.** View the [numerical comparisons](reference/comparison.csv) and [Table 5 bounds](reference/table5_certificates.csv) on GitHub. For the offline report, extract the ZIP and open `Report.html` in a browser.
 - **Use a notebook.** Open [Network_Merger.ipynb](Network_Merger.ipynb) in a Python notebook environment with the three libraries listed below. Select **Run All**. The notebook is self-contained and writes to a fresh directory.
 - **Run the script.** In a Python 3.10+ environment, open a terminal in the extracted folder and run the following commands. Only the second command is needed if the libraries are already installed.
@@ -28,6 +28,19 @@ The single script includes all inputs. It needs no manuscript, author data, API 
 A typical run takes a few seconds on a CPU. For the same package versions as the automated checks, use `python -m pip install -r requirements-reference.txt` on Python 3.12.
 
 The reference run used Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0 and SymPy 1.14.0. Other versions may yield different final digits or equivalent optimizer locations. The mathematical certificates use exact arithmetic.
+
+## Check the notebook
+
+After running `python verify.py`, run both commands in the same environment.
+
+```sh
+python check_notebook.py
+python -m unittest -v test_check_notebook
+```
+
+The checker executes all notebook code cells in a fresh directory. It requires all six output files to match the script byte for byte, including computed values, certificate endpoints, search matrices and the Table 7 grid. A missing file or difference stops the check.
+
+It also compares the run with `reference/`. The printed targets, exact-arithmetic results, certificate endpoints, Table 7 grid and test outcomes must agree. Library versions and Table 5 search diagnostics can vary. The checker validates the saved matrices in both runs, recomputes their surplus changes and checks the estimates against the unrounded endpoints. Across environments it allows absolute differences up to `1e-8` for Table 5 search values and `1e-5` percentage points for the increase in width. The exact enclosures determine the published rounding.
 
 ## Where to look
 

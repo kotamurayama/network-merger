@@ -1,6 +1,6 @@
 # Table 5 | Certifying the reported precision
 
-The optimization uses eight unknown cross-market links. This note bounds the supremum without assuming that the maximizing network is symmetric, unique or interior. The enclosures below come from exact arithmetic in `certificates.py`. The search estimates in [Bounds.md](Bounds.md) play no role in the inequalities.
+The optimization uses eight unknown cross-market links. This note bounds the supremum without assuming that the maximizing network is symmetric, unique or interior. The functions `upper_enclosure` and `run_certificates` in `verify.py` compute the enclosures below using exact arithmetic. The notebook includes both functions under “Table 5 · Global bounds”. The search estimates in [Bounds.md](Bounds.md) play no role in the inequalities.
 
 | Quantity profile | Enclosure of supremum | Enclosure of width |
 |---|---:|---:|
