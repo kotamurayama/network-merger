@@ -7,7 +7,7 @@
 
 [Working paper](https://drive.google.com/file/d/1Lq4FFXVoD_8BBv59DejQGwjNlzsZkhyz/view) · [arXiv](https://arxiv.org/abs/2612.16141) · [Download v1.0.1](https://github.com/kotamurayama/network-merger/archive/refs/tags/v1.0.1.zip) · [Results](reference/summary.txt)
 
-This package reproduces the numerical examples in the [10 December 2026 working paper](https://kotamurayama.github.io/#mergers). The computations use the 22 December TeX snapshot. Table numbering, numerical entries and signs agree across these versions.
+This package reproduces the numerical examples in the [22 December 2026 working paper](https://kotamurayama.github.io/#mergers). The computations use the TeX snapshot identified below. The table numbers, numerical entries and signs match those in the earlier PDF on the author’s website.
 
 All 48 numerical results in Tables 3–8 match the paper at the precision shown. All 12 insider signs in Tables 1–2 follow from the first-order conditions for feasible equilibria. The bounds in Table 5 also admit independent mathematical certificates.
 
