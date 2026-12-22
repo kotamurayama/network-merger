@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the paper and the version of the replication code used."
+type: software
+title: "Replication code for A Network Approach to Merger Analysis"
+authors:
+  - given-names: Kota
+    family-names: Murayama
+version: 1.0.0
+date-released: 2026-12-22
+repository-code: "https://github.com/kotamurayama/network-merger"
+url: "https://kotamurayama.github.io/#mergers"
+references:
+  - type: unpublished
+    title: "A Network Approach to Merger Analysis"
+    authors:
+      - given-names: Kota
+        family-names: Murayama
+    year: 2026
+    url: "https://arxiv.org/abs/2612.16141"

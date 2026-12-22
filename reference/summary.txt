@@ -1,0 +1,21 @@
+A Network Approach to Merger Analysis
+Numerical replication
+
+Python 3.12.16    NumPy 2.3.5    SciPy 1.17.0    SymPy 1.14.0
+
+T1    Balanced network                  11/11   PASS
+T2    System-component network          13/13   PASS
+T3    Aggregate markups                 33/33   PASS
+T4    Quantity alignment                28/28   PASS
+T5    Consumer-surplus bounds           42/42   PASS
+T6    Concentration rankings            15/15   PASS
+T7    Value of demand information       80/80   PASS
+T8    Cost reductions                   12/12   PASS
+Other Network illustrations              5/5    PASS
+
+Numerical cells in Tables 3-8 matched    48/48
+Additional numerical comparisons matched 24/24
+Other checks passed                      167/167
+
+All checks passed. Table 5 is certified at the precision printed in the paper.
+See comparison.csv for values and checks.csv for evidence.

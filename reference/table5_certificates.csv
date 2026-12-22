@@ -1,0 +1,11 @@
+profile,statistic,printed,enclosure_lo,enclosure_hi,certified
+Equal profiles,infimum,-0.475,-0.4750000000,-0.4750000000,True
+Equal profiles,supremum,-0.098,-0.0978897378,-0.0978897375,True
+Equal profiles,width,0.377,0.3771102622,0.3771102625,True
+Unequal firm sizes,infimum,-0.535,-0.5345235745,-0.5345235744,True
+Unequal firm sizes,supremum,0.051,0.0512985178,0.0513156162,True
+Unequal firm sizes,width,0.586,0.5858220922,0.5858391907,True
+Product specialization,infimum,-0.506,-0.5063049161,-0.5063049160,True
+Product specialization,supremum,0.027,0.0269108588,0.0271654051,True
+Product specialization,width,0.533,0.5332157748,0.5334703212,True
+Specialization versus equal profiles,increase (%),41,41.3951907474,41.4626899870,True
